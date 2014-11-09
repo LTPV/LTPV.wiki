@@ -1,0 +1,18 @@
+#summary HTML viewer: user guide
+=HTML viewer: user guide=
+==Zoom in==
+You can zoom in with <strong>[F2]</strong> key or with a left click-and-drag:
+<img src="http://ltpv.googlecode.com/git/README_inc/zoom_in_click_and_drag.png">
+
+==Zoom out==
+You can zoom in with <strong>[F1] key</strong> or by right-clicking.
+
+==go left/go right==
+  * Zoom out, then zoom in somewhere else
+  * Use arrow keys: ⇦/⇨
+
+==Get information about a task==
+You can either:
+  * Move you mouse over the task
+  * Click on it
+Furthermore, the advanced view gives you more detailed informations and a raw array of the XML provided informations.
