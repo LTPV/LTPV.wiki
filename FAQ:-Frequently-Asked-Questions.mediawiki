@@ -1,0 +1,14 @@
+=Frequently Asked Questions=
+
+==How to use this profiler with an OpenCL program?==
+Once the installation is performed, just run your program in terminal with the command: ltpv "./yourprogram arguments...". Once the program is ended, a firefox window should open with an ltpv analysis.
+
+==What if I also want to profile CPU tasks?==
+Let's say that you want to see profiling informations about a function call. You will have to include ltpv headers (#include<ltpv.h>) then surround your function call with the macro LTPV(). A second macro argument can be added to give a name to this call (as a C-string), and a third to give a thread number.
+
+==Can I profile multi-thread programs?==
+Of course. There is no particular trick. You can take advantage of the third LTPV macro parameter to indicate a thread id.
+
+==Can I use LTPV with a custom accelerator?==
+Yes. You can use the viewer by providing it a compliant XML file. Create this XML using your own library, possibly inspired from the C/C++ library.
+It is also true if you want to use it with unsupported languages, like SystemC, CUDA...
