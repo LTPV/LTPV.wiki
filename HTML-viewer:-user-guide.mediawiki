@@ -2,7 +2,7 @@
 =HTML viewer: user guide=
 ==Zoom in==
 You can zoom in with <strong>[F2]</strong> key or with a left click-and-drag:
-<img src="http://ltpv.googlecode.com/git/README_inc/zoom_in_click_and_drag.png">
+<img src="inc/zoom_in_click_and_drag.png">
 
 ==Zoom out==
 You can zoom in with <strong>[F1] key</strong> or by right-clicking.
