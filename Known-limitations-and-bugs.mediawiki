@@ -1,0 +1,6 @@
+=Known limitations and bugs=
+==Limitations==
+  * Only supported by Unix platforms for now
+  * Tested only with Nvidia card
+==Known bugs==
+  * LTPV() macro, when used with only one parameter, gives an invalid XML file if the inner argument contains characters such as &, <, >...
