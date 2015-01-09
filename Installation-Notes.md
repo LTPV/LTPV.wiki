@@ -11,6 +11,10 @@ Until now, this project was only used on Unix platform. Any help to make this pr
 * Open a terminal in ltpv/:
 
     cd ltpv/
+
     ./waf configure
+
     ./waf
+
     sudo ./waf install
+
