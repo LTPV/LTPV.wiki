@@ -9,6 +9,7 @@ Until now, this project was only used on Unix platform. Any help to make this pr
 	 - As a zip archive: [`wget https://github.com/LTPV/LTPV/archive/master.zip`](https://github.com/LTPV/LTPV/archive/master.zip)
 	 - With git: `git clone https://code.google.com/p/ltpv/`
  - Open a terminal in ltpv/:
+
     cd ltpv/
     ./waf configure
     ./waf
