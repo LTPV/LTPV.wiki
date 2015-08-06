@@ -30,9 +30,9 @@ or
 
     LTPV(my_function_to_track(), "My GPU function", [id of the displayed queue on the viewer] );
 
-Write OpenCL profiling data before the end of the program.
+gather OpenCL profiling data before the end of the program.
 =========================================================
-If you want to get xml file before the program ends (for example to get profil information from intel OpenCL implementation)
+If you want to gather profiling infos. before the program ends (for example to get profiling information from intel OpenCL implementation)
 
     LTPV_OPENCL_FINISH();
 
