@@ -12,7 +12,7 @@ Until now, this project was only used on Unix platform. Any help to make this pr
 
 ```
     cd ltpv/
-    ./waf configure
+    ./waf configure -m release
     ./waf
     sudo ./waf install
 ```
